@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/SureshShar/pbm_frontend.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/SureshShar/pbm_backend.git

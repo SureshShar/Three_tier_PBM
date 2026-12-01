@@ -1,11 +1,11 @@
-name: 🐛 Bug Report
-description: Create a report to help us improve the DevSecOps project
+name: Bug Report
+description: Report a bug
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to report a bug! Please ensure sensitive credentials (passwords, tokens, AWS keys) are redacted.
+        Thanks for reporting a bug! Please ensure credentials and secrets are redacted.
   - type: input
     id: summary
     attributes:
@@ -19,8 +19,8 @@ body:
       label: Steps to Reproduce
       description: Detailed steps to reproduce the issue
       placeholder: |
-        1. Run `terraform apply` in jenkins-server-terraform
-        2. Trigger Jenkins pipeline `app-code/Jenkinsfile`
+        1. Run `docker compose up -d`
+        2. Open http://localhost
         3. See error ...
     validations:
       required: true
@@ -35,11 +35,10 @@ body:
     id: environment
     attributes:
       label: Environment Details
-      description: Cloud provider, Kubernetes version, Terraform version, OS
+      description: Docker version, OS, browser
       value: |
-        - Cloud / Local: AWS / Minikube
-        - Terraform Version:
-        - Kubernetes Version:
-        - OS: Ubuntu 22.04 / macOS / Windows
+        - Docker Version:
+        - OS:
+        - Browser:
     validations:
       required: false

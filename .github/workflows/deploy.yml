@@ -17,5 +17,6 @@ jobs:
           script: |
             cd ~/three-tier-devsecops-project
             git pull origin main
+            git submodule update --init --recursive --remote
             docker compose up -d --build --remove-orphans
             docker image prune -f
