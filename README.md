@@ -2,7 +2,7 @@
 
 Deploy a full-stack React + Django + PostgreSQL application to **Amazon EKS** with an enterprise-grade, security-first CI/CD pipeline:
 **Jenkins** builds and automates code security scans (**SonarQube**, **OWASP Dependency-Check**, **Trivy**), pushes container images to **Amazon ECR**, and **Argo CD** continuously deploys them GitOps-style. **Prometheus** and **Grafana** provide real-time cluster observability. The entire Jenkins infrastructure is provisioned with **Terraform**.
-
+<!-- 
 [![Release](https://img.shields.io/github/v/release/codewithmuh/three-tier-devsecops-project?style=flat-square&color=blue)](https://github.com/codewithmuh/three-tier-devsecops-project/releases)
 [![Stars](https://img.shields.io/github/stars/codewithmuh/three-tier-devsecops-project?style=flat-square&color=gold)](https://github.com/codewithmuh/three-tier-devsecops-project/stargazers)
 [![Forks](https://img.shields.io/github/forks/codewithmuh/three-tier-devsecops-project?style=flat-square&color=blueviolet)](https://github.com/codewithmuh/three-tier-devsecops-project/network/members)
@@ -13,9 +13,9 @@ Deploy a full-stack React + Django + PostgreSQL application to **Amazon EKS** wi
 [![Trivy](https://img.shields.io/badge/Vulnerability%20Scan-Trivy-007acc?logo=aqua&logoColor=white)](https://trivy.dev/)
 [![SonarQube](https://img.shields.io/badge/SAST-SonarQube-4B9CD3?logo=sonarqube&logoColor=white)](https://www.sonarqube.org/)
 
-📺 **Video walkthrough:** https://youtu.be/UNF5JdUEfh8 &nbsp;·&nbsp; 📝 **Article:** [Deploying a three-tier DevSecOps web application on AWS EKS](https://www.linkedin.com/pulse/deploying-three-tier-devsecops-web-application-aws-eks-rashid-x7f9f/)
+📺 **Video walkthrough:** https://youtu.be/UNF5JdUEfh8 &nbsp;·&nbsp; 📝 **Article:** [Deploying a three-tier DevSecOps web application on AWS EKS](https://www.linkedin.com/pulse/deploying-three-tier-devsecops-web-application-aws-eks-rashid-x7f9f/) -->
 
-<img width="1280" height="720" alt="Three-tier DevSecOps project on AWS EKS" src="https://github.com/user-attachments/assets/a73bdc63-28f2-4a53-97ce-36313d8e412b" />
+<!-- <img width="1280" height="720" alt="Three-tier DevSecOps project on AWS EKS" src="https://github.com/user-attachments/assets/a73bdc63-28f2-4a53-97ce-36313d8e412b" /> -->
 
 ---
 
